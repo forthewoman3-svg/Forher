@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Someone Special ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(135deg,#ff4d6d,#ff8fab);
+    overflow:hidden;
+    height:100vh;
+    color:white;
+}
+
+/* MUSIC BUTTON */
+.music-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: linear-gradient(45deg, #ff4d6d, #ff8fab);
+    border: none;
+    border-radius: 50%;
+    width: 55px;
+    height: 55px;
+    font-size: 22px;
+    color: white;
+    cursor: pointer;
+    box-shadow: 0 0 15px rgba(255, 105, 180, 0.6);
+    z-index: 10001;
+    transition: 0.3s;
+}
+
+.music-btn:hover {
+    transform: scale(1.1);
+}
+
+/* SECTIONS */
+.section{
+    position:absolute;
+    width:100%;
+    height:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    transition:.8s;
+}
+.hidden{opacity:0;pointer-events:none;}
+
+/* LANDING */
+.landing h1{
+    font-family:'Great Vibes',cursive;
+    font-size:60px;
+    margin-bottom:20px;
+}
+
+.gift{
+    width:120px;
+    height:120px;
+    background:#ff1744;
+    border-radius:15px;
+    position:relative;
+    cursor:pointer;
+    box-shadow:0 0 25px rgba(255,255,255,.7);
+    transition:.3s;
+}
+.gift:hover{transform:scale(1.1);}
+
+.gift::before{
+    content:'';
+    position:absolute;
+    width:120px;
+    height:20px;
+    background:white;
+    top:-20px;
+    border-radius:10px 10px 0 0;
+}
+
+.click-text{
+    position:absolute;
+    bottom:-35px;
+    width:100%;
+    text-align:center;
+    animation:bounce 1.5s infinite;
+}
+@keyframes bounce{
+    0%,100%{transform:translateY(0);}
+    50%{transform:translateY(-8px);}
+}
+
+.btn{
+    margin:10px;
+    padding:12px 30px;
+    border:none;
+    border-radius:30px;
+    background:white;
+    color:#ff1744;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+.btn:hover{transform:scale(1.1);}
+
+/* DESKTOP 1 CARDS */
+.cards{
+    display:flex;
+    flex-direction:column;
+    gap:30px;
+    align-items:center;
+    max-height:80vh;
+    overflow-y:auto;
+    padding:20px;
+}
+
+.card{
+    background:rgba(255,255,255,0.2);
+    backdrop-filter:blur(12px);
+    padding:35px;
+    width:90%;
+    max-width:850px;
+    border-radius:25px;
+    font-size:1.15rem;
+    line-height:1.9;
+    box-shadow:0 15px 35px rgba(0,0,0,.2);
+}
+
+
+ body {
+    cursor: none;
+}
+
+/* Custom heart cursor */
+.custom-cursor {
+    position: fixed;
+    font-size: 24px;
+    pointer-events: none;
+    transform: translate(-50%, -50%);
+    z-index: 10000;
+}
+
+/* Glow effect */
+.cursor-glow {
+    position: fixed;
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    pointer-events: none;
+    background: radial-gradient(circle, rgba(255, 192, 203, 0.4) 0%, transparent 70%);
+    transform: translate(-50%, -50%);
+    z-index: 9999;
+}
+
+/* Floating hearts */
+.heart-trail {
+    position: fixed;
+    font-size: 18px;
+    pointer-events: none;
+    animation: floatUp 1s ease-out forwards;
+    z-index: 9999;
+}
+
+@keyframes floatUp {
+    0% {
+        opacity: 1;
+        transform: translate(-50%, -50%) scale(1);
+    }
+    100% {
+        opacity: 0;
+        transform: translate(-50%, -120%) scale(1.6);
+    }
+}
+
+
+
+/* DESKTOP 2 ENVELOPE */
+.envelope{
+    width:320px;
+    height:220px;
+    background:white;
+    position:relative;
+    border-radius:10px;
+    cursor:pointer;
+    perspective:1000px;
+}
+
+.flap{
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:#ff1744;
+    clip-path:polygon(0 0,100% 0,50% 50%);
+    transform-origin:top;
+    transition:.8s;
+}
+
+.envelope.open .flap{
+    transform:rotateX(180deg);
+}
+
+/* Hide default cursor */
+body {
+    cursor: none;
+}
+
+
+
+
+.letter{
+    position:absolute;
+    width:90%;
+    left:5%;
+    top:20px;
+    background:#ffe6ec;
+    padding:20px;
+    border-radius:10px;
+    opacity:0;
+    transition:.8s;
+    color:#ff1744;
+}
+
+.envelope.open .letter{
+    top:-150px;
+    opacity:1;
+}
+
+/* POLAROIDS */
+.polaroid{
+    position:absolute;
+    width:160px;
+    background:white;
+    padding:10px;
+    border-radius:8px;
+    box-shadow:0 10px 20px rgba(0,0,0,.3);
+}
+.polaroid img{width:100%;}
+
+.p1{top:10%;left:10%;transform:rotate(-10deg);}
+.p2{top:15%;right:10%;transform:rotate(8deg);}
+.p3{bottom:15%;left:15%;transform:rotate(6deg);}
+.p4{bottom:10%;right:15%;transform:rotate(-8deg);}
+.p5{top:45%;left:5%;transform:rotate(12deg);}
+
+/* BACK */
+.back{
+    position:absolute;
+    bottom:30px;
+    left:30px;
+    background:white;
+    color:#ff1744;
+    padding:10px 20px;
+    border-radius:30px;
+    cursor:pointer;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    .polaroid{width:110px;}
+    .landing h1{font-size:40px;}
+}
+</style>
+</head>
+
+<body>
+
+<audio id="bgMusic" loop>
+    <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<button id="musicToggle" class="music-btn">🎵</button>
+
+
+<!-- LANDING -->
+<div class="section landing" id="landing">
+    <h1>For the Woman I Love ❤️</h1>
+    <div class="gift" id="giftBox">
+        <div class="click-text">Click Me 💝</div>
+    </div>
+    <p style="margin:20px;">You wanna know what I’m holding back?</p>
+    <button class="btn" id="yesBtn">Yes</button>
+    <button class="btn" id="noBtn">No</button>
+</div>
+
+<!-- DESKTOP 1 -->
+<div class="section hidden" id="desktop1">
+    <div class="cards">
+
+        <div class="card">
+        You are the most incredible person I have ever met ❤️<br><br>
+        From the very first moment I saw you, I fell for your charm and grace ✨<br><br>
+        And as we grew closer, I fell even deeper — not just for your beauty, but for the beautiful soul you carry within 💫
+        </div>
+
+        <div class="card">
+        Forever doesn’t feel long enough when it comes to you 💕<br><br>
+        I want to know everything about you — what makes you laugh until you cry 😄<br>
+        and what makes you smile even when tears fall 🥺💖<br><br>
+        What we share means more to me than I can explain, and I would never want to risk losing that 🤍
+        </div>
+
+        <div class="card">
+        I made this entire thing just to tell you something simple, yet true… 💌<br><br>
+        There is someone in this world who adores you endlessly ❤️<br>
+        who cares for you deeply 🤍<br>
+        who would stand beside you no matter what 🌍✨<br><br>
+        I never want you to feel even the smallest inconvenience when I'm around — not stress, not sadness… not even hunger 🥺🍲<br><br>
+        So I learned how to cook and even tried mastering some of your favorite recipes — just so I can take care of you in the simplest, warmest way possible 💞✨<br><br>
+        No matter what the future holds for us, I promise I will never let you down 💫
+        </div>
+
+    </div>
+    <div class="back" onclick="goHome()">← Go Back</div>
+</div>
+
+<!-- DESKTOP 2 -->
+<div class="section hidden" id="desktop2">
+
+    <div class="polaroid p1"><img src="img1.jpg"></div>
+    <div class="polaroid p2"><img src="img2.jpg"></div>
+    <div class="polaroid p3"><img src="img3.jpg"></div>
+    <div class="polaroid p4"><img src="img4.jpg"></div>
+    <div class="polaroid p5"><img src="img5.jpg"></div>
+
+    <div class="envelope" id="envelope">
+        <div class="flap"></div>
+        <div class="letter">
+            <h3 style="font-family:'Great Vibes';font-size:30px;">Dear Dhiya,</h3>
+            You walked into my life so unexpectedly, yet somehow you became the most beautiful part of it.
+No matter what we are today or tomorrow, I’m just grateful that I get to know you. ❤️ I bought these with a smile, hoping I’ll get to gift them to you myself someday.✨
+        </div>
+    </div>
+
+    <div class="back" onclick="goHome()">← Go Back</div>
+</div>
+<div class="custom-cursor" id="customCursor">❤️</div>
+<div class="cursor-glow" id="cursorGlow"></div>
+
+
+
+<script>
+
+const landing = document.getElementById("landing");
+const desktop1 = document.getElementById("desktop1");
+const desktop2 = document.getElementById("desktop2");
+
+const customCursor = document.getElementById("customCursor");
+const glow = document.getElementById("cursorGlow");
+
+/* Move cursor + glow + heart trail */
+document.addEventListener("mousemove", (e) => {
+
+    if (customCursor) {
+        customCursor.style.left = e.clientX + "px";
+        customCursor.style.top = e.clientY + "px";
+    }
+
+    if (glow) {
+        glow.style.left = e.clientX + "px";
+        glow.style.top = e.clientY + "px";
+    }
+
+    createHeart(e.clientX, e.clientY);
+});
+
+/* Touch support */
+document.addEventListener("touchmove", (e) => {
+    const touch = e.touches[0];
+
+    if (customCursor) {
+        customCursor.style.left = touch.clientX + "px";
+        customCursor.style.top = touch.clientY + "px";
+    }
+
+    if (glow) {
+        glow.style.left = touch.clientX + "px";
+        glow.style.top = touch.clientY + "px";
+    }
+
+    createHeart(touch.clientX, touch.clientY);
+});
+
+/* Floating heart */
+function createHeart(x, y) {
+    const heart = document.createElement("div");
+    heart.classList.add("heart-trail");
+    heart.innerHTML = "💖";
+    heart.style.left = x + "px";
+    heart.style.top = y + "px";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 1000);
+}
+
+/* Click explosion */
+document.addEventListener("click", (e) => {
+    for (let i = 0; i < 8; i++) {
+        const heart = document.createElement("div");
+        heart.classList.add("heart-trail");
+        heart.innerHTML = "💘";
+        heart.style.left = e.clientX + "px";
+        heart.style.top = e.clientY + "px";
+        heart.style.transform = `translate(-50%, -50%) rotate(${Math.random()*360}deg)`;
+
+        document.body.appendChild(heart);
+
+        setTimeout(() => {
+            heart.remove();
+        }, 1000);
+    }
+});
+
+/* Hover grow effect */
+document.querySelectorAll("button, a").forEach(el => {
+    el.addEventListener("mouseenter", () => {
+        if (customCursor) {
+            customCursor.style.transform = "translate(-50%, -50%) scale(1.6)";
+        }
+    });
+
+    el.addEventListener("mouseleave", () => {
+        if (customCursor) {
+            customCursor.style.transform = "translate(-50%, -50%) scale(1)";
+        }
+    });
+});
+
+/* Page navigation */
+document.getElementById("yesBtn").onclick = () => {
+    landing.classList.add("hidden");
+    desktop1.classList.remove("hidden");
+};
+
+document.getElementById("giftBox").onclick = () => {
+    landing.classList.add("hidden");
+    desktop2.classList.remove("hidden");
+
+    // Get audio safely
+    const bgMusic = document.getElementById("bgMusic");
+
+    if (bgMusic) {
+        bgMusic.play().catch(() => {
+            console.log("Autoplay blocked");
+        });
+    }
+};
+
+function goHome(){
+    desktop1.classList.add("hidden");
+    desktop2.classList.add("hidden");
+    landing.classList.remove("hidden");
+}
+
+document.getElementById("envelope").onclick = function(){
+    this.classList.toggle("open");
+};
+
+/* Naughty moving No button */
+const noBtn = document.getElementById("noBtn");
+noBtn.addEventListener("mouseover", () => {
+    noBtn.style.position = "absolute";
+    noBtn.style.left = Math.random()*80 + "%";
+    noBtn.style.top = Math.random()*80 + "%";
+});
+
+const music = document.getElementById("bgMusic");
+const musicToggle = document.getElementById("musicToggle");
+
+/* Try autoplay (works after first interaction) */
+document.addEventListener("click", () => {
+    music.play().catch(() => {});
+}, { once: true });
+
+/* Toggle button */
+musicToggle.addEventListener("click", () => {
+    if (music.paused) {
+        music.play();
+        musicToggle.innerHTML = "🎵";
+    } else {
+        music.pause();
+        musicToggle.innerHTML = "🔇";
+    }
+});
+
+
+</script>
+
+
+</body>
+</html>
